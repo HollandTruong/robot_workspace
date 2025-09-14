@@ -1,0 +1,6 @@
+Invoking command in '/home/dev/robot_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/dev/robot_ws/src/sllidar_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/dev/robot_ws/install/sllidar_ros2
+Invoked command in '/home/dev/robot_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/dev/robot_ws/src/sllidar_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/dev/robot_ws/install/sllidar_ros2
+Invoking command in '/home/dev/robot_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/dev/robot_ws/build/sllidar_ros2 -- -j2 -l2
+Invoked command in '/home/dev/robot_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/dev/robot_ws/build/sllidar_ros2 -- -j2 -l2
+Invoking command in '/home/dev/robot_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/dev/robot_ws/build/sllidar_ros2
+Invoked command in '/home/dev/robot_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/dev/robot_ws/build/sllidar_ros2

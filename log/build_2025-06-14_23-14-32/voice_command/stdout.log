@@ -1,0 +1,23 @@
+running develop
+running egg_info
+creating voice_command.egg-info
+writing voice_command.egg-info/PKG-INFO
+writing dependency_links to voice_command.egg-info/dependency_links.txt
+writing entry points to voice_command.egg-info/entry_points.txt
+writing requirements to voice_command.egg-info/requires.txt
+writing top-level names to voice_command.egg-info/top_level.txt
+writing manifest file 'voice_command.egg-info/SOURCES.txt'
+reading manifest file 'voice_command.egg-info/SOURCES.txt'
+writing manifest file 'voice_command.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/dev/robot_ws/install/voice_command/lib/python3.8/site-packages/site.py
+Creating /home/dev/robot_ws/install/voice_command/lib/python3.8/site-packages/voice-command.egg-link (link to .)
+Installing voice_publisher_node script to /home/dev/robot_ws/install/voice_command/lib/voice_command
+
+Installed /home/dev/robot_ws/build/voice_command
+running symlink_data
+creating /home/dev/robot_ws/install/voice_command/share/ament_index
+creating /home/dev/robot_ws/install/voice_command/share/ament_index/resource_index
+creating /home/dev/robot_ws/install/voice_command/share/ament_index/resource_index/packages
+symbolically linking /home/dev/robot_ws/build/voice_command/resource/voice_command -> /home/dev/robot_ws/install/voice_command/share/ament_index/resource_index/packages
+symbolically linking /home/dev/robot_ws/build/voice_command/package.xml -> /home/dev/robot_ws/install/voice_command/share/voice_command

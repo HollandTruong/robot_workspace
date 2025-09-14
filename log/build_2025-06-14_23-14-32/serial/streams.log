@@ -1,0 +1,44 @@
+[0.030s] Invoking command in '/home/dev/robot_ws/build/serial': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/dev/robot_ws/src/serial -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/dev/robot_ws/install/serial
+[0.082s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.121s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.346s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.368s] -- Found ament_cmake_gtest: 0.9.12 (/opt/ros/foxy/share/ament_cmake_gtest/cmake)
+[0.389s] -- Found gtest sources under '/opt/ros/foxy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.467s] -- Configuring done
+[0.500s] -- Generating done
+[0.504s] -- Build files have been written to: /home/dev/robot_ws/build/serial
+[0.510s] Invoked command in '/home/dev/robot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/dev/robot_ws/src/serial -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/dev/robot_ws/install/serial
+[0.511s] Invoking command in '/home/dev/robot_ws/build/serial': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/dev/robot_ws/build/serial -- -j2 -l2
+[0.571s] [ 28%] Built target serial
+[0.598s] [ 42%] Built target gtest
+[0.608s] [ 57%] Built target gtest_main
+[0.632s] [ 71%] Built target serial_example
+[0.646s] [ 85%] Built target serial-test-timer
+[0.671s] [100%] Built target serial-test
+[0.684s] Invoked command in '/home/dev/robot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/dev/robot_ws/build/serial -- -j2 -l2
+[0.701s] Invoking command in '/home/dev/robot_ws/build/serial': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/dev/robot_ws/build/serial
+[0.709s] -- Install configuration: ""
+[0.710s] -- Execute custom install script
+[0.710s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/lib/libserial.a
+[0.711s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/include/serial/serial.h
+[0.711s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/include/serial/v8stdint.h
+[0.712s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/environment/library_path.sh
+[0.712s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/environment/library_path.dsv
+[0.713s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/ament_index/resource_index/package_run_dependencies/serial
+[0.713s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/ament_index/resource_index/parent_prefix_path/serial
+[0.714s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/environment/ament_prefix_path.sh
+[0.714s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/environment/ament_prefix_path.dsv
+[0.715s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/environment/path.sh
+[0.715s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/environment/path.dsv
+[0.717s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/local_setup.bash
+[0.717s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/local_setup.sh
+[0.718s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/local_setup.zsh
+[0.718s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/local_setup.dsv
+[0.718s] -- Symlinking: /home/dev/robot_ws/install/serial/share/serial/package.dsv
+[0.728s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/ament_index/resource_index/packages/serial
+[0.728s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.730s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake
+[0.730s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/cmake/serialConfig.cmake
+[0.735s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/cmake/serialConfig-version.cmake
+[0.735s] -- Up-to-date symlink: /home/dev/robot_ws/install/serial/share/serial/package.xml
+[0.735s] Invoked command in '/home/dev/robot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/dev/robot_ws/build/serial

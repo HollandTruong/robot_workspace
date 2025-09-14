@@ -1,0 +1,26 @@
+[0.669s] Invoking command in '/home/dev/robot_ws/build/serial_motor_demo': AMENT_PREFIX_PATH=/home/dev/robot_ws/install/serial_motor_demo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/dev/robot_ws/install/serial_motor_demo_msgs LD_LIBRARY_PATH=/home/dev/robot_ws/install/serial_motor_demo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/dev/robot_ws/build/serial_motor_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dev/robot_ws/install/serial_motor_demo/lib/python3.8/site-packages:/home/dev/robot_ws/install/serial_motor_demo_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dev/robot_ws/build/serial_motor_demo/build --no-deps symlink_data
+[0.912s] running develop
+[1.041s] running egg_info
+[1.041s] creating serial_motor_demo.egg-info
+[1.041s] writing serial_motor_demo.egg-info/PKG-INFO
+[1.041s] writing dependency_links to serial_motor_demo.egg-info/dependency_links.txt
+[1.042s] writing entry points to serial_motor_demo.egg-info/entry_points.txt
+[1.042s] writing requirements to serial_motor_demo.egg-info/requires.txt
+[1.042s] writing top-level names to serial_motor_demo.egg-info/top_level.txt
+[1.043s] writing manifest file 'serial_motor_demo.egg-info/SOURCES.txt'
+[1.067s] reading manifest file 'serial_motor_demo.egg-info/SOURCES.txt'
+[1.068s] writing manifest file 'serial_motor_demo.egg-info/SOURCES.txt'
+[1.105s] running build_ext
+[1.105s] Creating /home/dev/robot_ws/install/serial_motor_demo/lib/python3.8/site-packages/site.py
+[1.108s] Creating /home/dev/robot_ws/install/serial_motor_demo/lib/python3.8/site-packages/serial-motor-demo.egg-link (link to .)
+[1.109s] Installing driver script to /home/dev/robot_ws/install/serial_motor_demo/lib/serial_motor_demo
+[1.109s] Installing gui script to /home/dev/robot_ws/install/serial_motor_demo/lib/serial_motor_demo
+[1.109s] 
+[1.109s] Installed /home/dev/robot_ws/build/serial_motor_demo
+[1.109s] running symlink_data
+[1.110s] creating /home/dev/robot_ws/install/serial_motor_demo/share/ament_index
+[1.110s] creating /home/dev/robot_ws/install/serial_motor_demo/share/ament_index/resource_index
+[1.110s] creating /home/dev/robot_ws/install/serial_motor_demo/share/ament_index/resource_index/packages
+[1.110s] symbolically linking /home/dev/robot_ws/build/serial_motor_demo/resource/serial_motor_demo -> /home/dev/robot_ws/install/serial_motor_demo/share/ament_index/resource_index/packages
+[1.110s] symbolically linking /home/dev/robot_ws/build/serial_motor_demo/package.xml -> /home/dev/robot_ws/install/serial_motor_demo/share/serial_motor_demo
+[1.135s] Invoked command in '/home/dev/robot_ws/build/serial_motor_demo' returned '0': AMENT_PREFIX_PATH=/home/dev/robot_ws/install/serial_motor_demo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/dev/robot_ws/install/serial_motor_demo_msgs LD_LIBRARY_PATH=/home/dev/robot_ws/install/serial_motor_demo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/dev/robot_ws/build/serial_motor_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dev/robot_ws/install/serial_motor_demo/lib/python3.8/site-packages:/home/dev/robot_ws/install/serial_motor_demo_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dev/robot_ws/build/serial_motor_demo/build --no-deps symlink_data

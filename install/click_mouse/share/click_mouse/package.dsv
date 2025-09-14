@@ -1,0 +1,9 @@
+source;share/click_mouse/hook/pythonpath.ps1
+source;share/click_mouse/hook/pythonpath.dsv
+source;share/click_mouse/hook/pythonpath.sh
+source;share/click_mouse/hook/ament_prefix_path.ps1
+source;share/click_mouse/hook/ament_prefix_path.dsv
+source;share/click_mouse/hook/ament_prefix_path.sh
+source;../../build/click_mouse/share/click_mouse/hook/pythonpath_develop.ps1
+source;../../build/click_mouse/share/click_mouse/hook/pythonpath_develop.dsv
+source;../../build/click_mouse/share/click_mouse/hook/pythonpath_develop.sh

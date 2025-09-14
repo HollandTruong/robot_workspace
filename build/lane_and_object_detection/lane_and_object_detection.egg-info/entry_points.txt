@@ -1,0 +1,3 @@
+[console_scripts]
+lane_and_object_detection_node = lane_and_object_detection.lane_and_object_detection_node:main
+

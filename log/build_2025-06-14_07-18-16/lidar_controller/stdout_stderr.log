@@ -1,0 +1,35 @@
+running develop
+Removing /home/dev/robot_ws/install/lidar_controller/lib/python3.8/site-packages/lidar-controller.egg-link (link to .)
+running egg_info
+writing ../../build/lidar_controller/lidar_controller.egg-info/PKG-INFO
+writing dependency_links to ../../build/lidar_controller/lidar_controller.egg-info/dependency_links.txt
+writing entry points to ../../build/lidar_controller/lidar_controller.egg-info/entry_points.txt
+writing requirements to ../../build/lidar_controller/lidar_controller.egg-info/requires.txt
+writing top-level names to ../../build/lidar_controller/lidar_controller.egg-info/top_level.txt
+reading manifest file '../../build/lidar_controller/lidar_controller.egg-info/SOURCES.txt'
+writing manifest file '../../build/lidar_controller/lidar_controller.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/dev/robot_ws/build/lidar_controller/build
+creating /home/dev/robot_ws/build/lidar_controller/build/lib
+creating /home/dev/robot_ws/build/lidar_controller/build/lib/lidar_controller
+copying lidar_controller/lidar_control.py -> /home/dev/robot_ws/build/lidar_controller/build/lib/lidar_controller
+copying lidar_controller/cmdvel_serial.py -> /home/dev/robot_ws/build/lidar_controller/build/lib/lidar_controller
+copying lidar_controller/__init__.py -> /home/dev/robot_ws/build/lidar_controller/build/lib/lidar_controller
+running install
+running install_lib
+creating /home/dev/robot_ws/install/lidar_controller/lib/python3.8/site-packages/lidar_controller
+copying /home/dev/robot_ws/build/lidar_controller/build/lib/lidar_controller/lidar_control.py -> /home/dev/robot_ws/install/lidar_controller/lib/python3.8/site-packages/lidar_controller
+copying /home/dev/robot_ws/build/lidar_controller/build/lib/lidar_controller/cmdvel_serial.py -> /home/dev/robot_ws/install/lidar_controller/lib/python3.8/site-packages/lidar_controller
+copying /home/dev/robot_ws/build/lidar_controller/build/lib/lidar_controller/__init__.py -> /home/dev/robot_ws/install/lidar_controller/lib/python3.8/site-packages/lidar_controller
+byte-compiling /home/dev/robot_ws/install/lidar_controller/lib/python3.8/site-packages/lidar_controller/lidar_control.py to lidar_control.cpython-38.pyc
+byte-compiling /home/dev/robot_ws/install/lidar_controller/lib/python3.8/site-packages/lidar_controller/cmdvel_serial.py to cmdvel_serial.cpython-38.pyc
+byte-compiling /home/dev/robot_ws/install/lidar_controller/lib/python3.8/site-packages/lidar_controller/__init__.py to __init__.cpython-38.pyc
+running install_data
+copying resource/lidar_controller -> /home/dev/robot_ws/install/lidar_controller/share/ament_index/resource_index/packages
+copying package.xml -> /home/dev/robot_ws/install/lidar_controller/share/lidar_controller
+running install_egg_info
+Copying ../../build/lidar_controller/lidar_controller.egg-info to /home/dev/robot_ws/install/lidar_controller/lib/python3.8/site-packages/lidar_controller-0.0.0-py3.8.egg-info
+running install_scripts
+Installing lidar_control script to /home/dev/robot_ws/install/lidar_controller/lib/lidar_controller
+writing list of installed files to '/home/dev/robot_ws/build/lidar_controller/install.log'

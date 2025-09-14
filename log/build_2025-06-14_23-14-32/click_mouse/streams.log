@@ -1,0 +1,20 @@
+[0.751s] Invoking command in '/home/dev/robot_ws/build/click_mouse': PYTHONPATH=/home/dev/robot_ws/build/click_mouse/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dev/robot_ws/build/click_mouse/build --no-deps symlink_data --force
+[1.024s] running develop
+[1.136s] running egg_info
+[1.136s] writing click_mouse.egg-info/PKG-INFO
+[1.137s] writing dependency_links to click_mouse.egg-info/dependency_links.txt
+[1.137s] writing entry points to click_mouse.egg-info/entry_points.txt
+[1.137s] writing requirements to click_mouse.egg-info/requires.txt
+[1.138s] writing top-level names to click_mouse.egg-info/top_level.txt
+[1.164s] reading manifest file 'click_mouse.egg-info/SOURCES.txt'
+[1.165s] writing manifest file 'click_mouse.egg-info/SOURCES.txt'
+[1.203s] running build_ext
+[1.203s] Creating /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/site.py
+[1.205s] Creating /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/click-mouse.egg-link (link to .)
+[1.206s] Installing click_mouse script to /home/dev/robot_ws/install/click_mouse/lib/click_mouse
+[1.206s] 
+[1.206s] Installed /home/dev/robot_ws/build/click_mouse
+[1.206s] running symlink_data
+[1.206s] symbolically linking /home/dev/robot_ws/build/click_mouse/resource/click_mouse -> /home/dev/robot_ws/install/click_mouse/share/ament_index/resource_index/packages
+[1.206s] symbolically linking /home/dev/robot_ws/build/click_mouse/package.xml -> /home/dev/robot_ws/install/click_mouse/share/click_mouse
+[1.236s] Invoked command in '/home/dev/robot_ws/build/click_mouse' returned '0': PYTHONPATH=/home/dev/robot_ws/build/click_mouse/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dev/robot_ws/build/click_mouse/build --no-deps symlink_data --force

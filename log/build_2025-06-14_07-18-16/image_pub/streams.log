@@ -1,0 +1,48 @@
+[0.022s] Invoking command in '/home/dev/robot_ws/build/image_pub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dev/dev_ws/install/object_detection:/home/dev/dev_ws/install/decision_making:/home/dev/dev_ws/install/camera_reader:/home/dev/dev_ws/install/ball_tracker:/opt/ros/foxy /usr/bin/cmake /home/dev/robot_ws/src/csi-camera-ros-wrapper/image_pub -DCMAKE_INSTALL_PREFIX=/home/dev/robot_ws/install/image_pub
+[0.051s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.086s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.283s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.315s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[0.384s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.387s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[0.492s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.612s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[0.618s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.837s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[1.037s] -- Configuring done
+[1.079s] -- Generating done
+[1.092s] -- Build files have been written to: /home/dev/robot_ws/build/image_pub
+[1.099s] Invoked command in '/home/dev/robot_ws/build/image_pub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dev/dev_ws/install/object_detection:/home/dev/dev_ws/install/decision_making:/home/dev/dev_ws/install/camera_reader:/home/dev/dev_ws/install/ball_tracker:/opt/ros/foxy /usr/bin/cmake /home/dev/robot_ws/src/csi-camera-ros-wrapper/image_pub -DCMAKE_INSTALL_PREFIX=/home/dev/robot_ws/install/image_pub
+[1.102s] Invoking command in '/home/dev/robot_ws/build/image_pub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dev/dev_ws/install/object_detection:/home/dev/dev_ws/install/decision_making:/home/dev/dev_ws/install/camera_reader:/home/dev/dev_ws/install/ball_tracker:/opt/ros/foxy /usr/bin/cmake --build /home/dev/robot_ws/build/image_pub -- -j2 -l2
+[1.208s] [ 33%] Built target mono_image_pub
+[1.224s] [ 66%] Built target stereo_image_pub
+[1.242s] [100%] Built target camera_calibration_pub
+[1.252s] Invoked command in '/home/dev/robot_ws/build/image_pub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dev/dev_ws/install/object_detection:/home/dev/dev_ws/install/decision_making:/home/dev/dev_ws/install/camera_reader:/home/dev/dev_ws/install/ball_tracker:/opt/ros/foxy /usr/bin/cmake --build /home/dev/robot_ws/build/image_pub -- -j2 -l2
+[1.256s] Invoking command in '/home/dev/robot_ws/build/image_pub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dev/dev_ws/install/object_detection:/home/dev/dev_ws/install/decision_making:/home/dev/dev_ws/install/camera_reader:/home/dev/dev_ws/install/ball_tracker:/opt/ros/foxy /usr/bin/cmake --install /home/dev/robot_ws/build/image_pub
+[1.268s] -- Install configuration: ""
+[1.268s] -- Execute custom install script
+[1.269s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/lib/image_pub/mono_image_pub
+[1.269s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/lib/image_pub/stereo_image_pub
+[1.269s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/lib/image_pub/camera_calibration_pub
+[1.273s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub//launch/raw_image_pub.launch.py
+[1.274s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub//launch/stereo_rect_image_pub.launch.py
+[1.277s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub//config/cal_results/extrinsics.yml
+[1.279s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub//config/cal_results/intrinsics.yml
+[1.279s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub//config/imx21983_raw_image_pub.yaml
+[1.280s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub//config/imx21983_stereo_rect_image_pub.yaml
+[1.283s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/ament_index/resource_index/package_run_dependencies/image_pub
+[1.285s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/ament_index/resource_index/parent_prefix_path/image_pub
+[1.286s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub/environment/ament_prefix_path.sh
+[1.286s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub/environment/ament_prefix_path.dsv
+[1.287s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub/environment/path.sh
+[1.288s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub/environment/path.dsv
+[1.289s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub/local_setup.bash
+[1.289s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub/local_setup.sh
+[1.290s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub/local_setup.zsh
+[1.291s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub/local_setup.dsv
+[1.291s] -- Symlinking: /home/dev/robot_ws/install/image_pub/share/image_pub/package.dsv
+[1.300s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/ament_index/resource_index/packages/image_pub
+[1.302s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub/cmake/image_pubConfig.cmake
+[1.303s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub/cmake/image_pubConfig-version.cmake
+[1.304s] -- Up-to-date symlink: /home/dev/robot_ws/install/image_pub/share/image_pub/package.xml
+[1.306s] Invoked command in '/home/dev/robot_ws/build/image_pub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dev/dev_ws/install/object_detection:/home/dev/dev_ws/install/decision_making:/home/dev/dev_ws/install/camera_reader:/home/dev/dev_ws/install/ball_tracker:/opt/ros/foxy /usr/bin/cmake --install /home/dev/robot_ws/build/image_pub

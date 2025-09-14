@@ -1,0 +1,20 @@
+[0.623s] Invoking command in '/home/dev/robot_ws/build/mouse_click_pub': PYTHONPATH=/home/dev/robot_ws/build/mouse_click_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dev/robot_ws/install/mouse_click_pub/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dev/robot_ws/build/mouse_click_pub/build --no-deps symlink_data --force
+[0.833s] running develop
+[0.941s] running egg_info
+[0.942s] writing mouse_click_pub.egg-info/PKG-INFO
+[0.943s] writing dependency_links to mouse_click_pub.egg-info/dependency_links.txt
+[0.943s] writing entry points to mouse_click_pub.egg-info/entry_points.txt
+[0.943s] writing requirements to mouse_click_pub.egg-info/requires.txt
+[0.944s] writing top-level names to mouse_click_pub.egg-info/top_level.txt
+[0.967s] reading manifest file 'mouse_click_pub.egg-info/SOURCES.txt'
+[0.971s] writing manifest file 'mouse_click_pub.egg-info/SOURCES.txt'
+[1.003s] running build_ext
+[1.003s] Creating /home/dev/robot_ws/install/mouse_click_pub/lib/python3.8/site-packages/site.py
+[1.005s] Creating /home/dev/robot_ws/install/mouse_click_pub/lib/python3.8/site-packages/mouse-click-pub.egg-link (link to .)
+[1.006s] Installing mouse_click_node script to /home/dev/robot_ws/install/mouse_click_pub/lib/mouse_click_pub
+[1.007s] 
+[1.007s] Installed /home/dev/robot_ws/build/mouse_click_pub
+[1.007s] running symlink_data
+[1.007s] symbolically linking /home/dev/robot_ws/build/mouse_click_pub/resource/mouse_click_pub -> /home/dev/robot_ws/install/mouse_click_pub/share/ament_index/resource_index/packages
+[1.007s] symbolically linking /home/dev/robot_ws/build/mouse_click_pub/package.xml -> /home/dev/robot_ws/install/mouse_click_pub/share/mouse_click_pub
+[1.044s] Invoked command in '/home/dev/robot_ws/build/mouse_click_pub' returned '0': PYTHONPATH=/home/dev/robot_ws/build/mouse_click_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dev/robot_ws/install/mouse_click_pub/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dev/robot_ws/build/mouse_click_pub/build --no-deps symlink_data --force

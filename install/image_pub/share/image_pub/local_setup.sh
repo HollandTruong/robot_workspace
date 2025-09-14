@@ -1,0 +1,1 @@
+/home/dev/robot_ws/build/image_pub/ament_cmake_environment_hooks/local_setup.sh

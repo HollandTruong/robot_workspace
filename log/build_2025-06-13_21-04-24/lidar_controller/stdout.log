@@ -1,0 +1,23 @@
+running develop
+running egg_info
+creating lidar_controller.egg-info
+writing lidar_controller.egg-info/PKG-INFO
+writing dependency_links to lidar_controller.egg-info/dependency_links.txt
+writing entry points to lidar_controller.egg-info/entry_points.txt
+writing requirements to lidar_controller.egg-info/requires.txt
+writing top-level names to lidar_controller.egg-info/top_level.txt
+writing manifest file 'lidar_controller.egg-info/SOURCES.txt'
+reading manifest file 'lidar_controller.egg-info/SOURCES.txt'
+writing manifest file 'lidar_controller.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/dev/robot_ws/install/lidar_controller/lib/python3.8/site-packages/site.py
+Creating /home/dev/robot_ws/install/lidar_controller/lib/python3.8/site-packages/lidar-controller.egg-link (link to .)
+Installing lidar_control script to /home/dev/robot_ws/install/lidar_controller/lib/lidar_controller
+
+Installed /home/dev/robot_ws/build/lidar_controller
+running symlink_data
+creating /home/dev/robot_ws/install/lidar_controller/share/ament_index
+creating /home/dev/robot_ws/install/lidar_controller/share/ament_index/resource_index
+creating /home/dev/robot_ws/install/lidar_controller/share/ament_index/resource_index/packages
+symbolically linking /home/dev/robot_ws/build/lidar_controller/resource/lidar_controller -> /home/dev/robot_ws/install/lidar_controller/share/ament_index/resource_index/packages
+symbolically linking /home/dev/robot_ws/build/lidar_controller/package.xml -> /home/dev/robot_ws/install/lidar_controller/share/lidar_controller

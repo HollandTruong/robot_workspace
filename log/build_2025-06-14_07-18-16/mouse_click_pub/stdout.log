@@ -1,0 +1,22 @@
+running egg_info
+writing ../../build/mouse_click_pub/mouse_click_pub.egg-info/PKG-INFO
+writing dependency_links to ../../build/mouse_click_pub/mouse_click_pub.egg-info/dependency_links.txt
+writing entry points to ../../build/mouse_click_pub/mouse_click_pub.egg-info/entry_points.txt
+writing requirements to ../../build/mouse_click_pub/mouse_click_pub.egg-info/requires.txt
+writing top-level names to ../../build/mouse_click_pub/mouse_click_pub.egg-info/top_level.txt
+reading manifest file '../../build/mouse_click_pub/mouse_click_pub.egg-info/SOURCES.txt'
+writing manifest file '../../build/mouse_click_pub/mouse_click_pub.egg-info/SOURCES.txt'
+running build
+running build_py
+copying mouse_click_pub/mouse_click_node.py -> /home/dev/robot_ws/build/mouse_click_pub/build/lib/mouse_click_pub
+running install
+running install_lib
+copying /home/dev/robot_ws/build/mouse_click_pub/build/lib/mouse_click_pub/mouse_click_node.py -> /home/dev/robot_ws/install/mouse_click_pub/lib/python3.8/site-packages/mouse_click_pub
+byte-compiling /home/dev/robot_ws/install/mouse_click_pub/lib/python3.8/site-packages/mouse_click_pub/mouse_click_node.py to mouse_click_node.cpython-38.pyc
+running install_data
+running install_egg_info
+removing '/home/dev/robot_ws/install/mouse_click_pub/lib/python3.8/site-packages/mouse_click_pub-0.0.0-py3.8.egg-info' (and everything under it)
+Copying ../../build/mouse_click_pub/mouse_click_pub.egg-info to /home/dev/robot_ws/install/mouse_click_pub/lib/python3.8/site-packages/mouse_click_pub-0.0.0-py3.8.egg-info
+running install_scripts
+Installing mouse_click_node script to /home/dev/robot_ws/install/mouse_click_pub/lib/mouse_click_pub
+writing list of installed files to '/home/dev/robot_ws/build/mouse_click_pub/install.log'

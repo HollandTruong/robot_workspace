@@ -1,0 +1,20 @@
+[0.765s] Invoking command in '/home/dev/robot_ws/build/lane_and_object_detection': PYTHONPATH=/home/dev/robot_ws/build/lane_and_object_detection/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dev/robot_ws/install/lane_and_object_detection/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dev/robot_ws/build/lane_and_object_detection/build --no-deps symlink_data --force
+[0.969s] running develop
+[1.076s] running egg_info
+[1.076s] writing lane_and_object_detection.egg-info/PKG-INFO
+[1.078s] writing dependency_links to lane_and_object_detection.egg-info/dependency_links.txt
+[1.078s] writing entry points to lane_and_object_detection.egg-info/entry_points.txt
+[1.078s] writing requirements to lane_and_object_detection.egg-info/requires.txt
+[1.079s] writing top-level names to lane_and_object_detection.egg-info/top_level.txt
+[1.105s] reading manifest file 'lane_and_object_detection.egg-info/SOURCES.txt'
+[1.107s] writing manifest file 'lane_and_object_detection.egg-info/SOURCES.txt'
+[1.148s] running build_ext
+[1.148s] Creating /home/dev/robot_ws/install/lane_and_object_detection/lib/python3.8/site-packages/lane-and-object-detection.egg-link (link to .)
+[1.149s] Installing lane_and_object_detection_node script to /home/dev/robot_ws/install/lane_and_object_detection/lib/lane_and_object_detection
+[1.149s] 
+[1.149s] Installed /home/dev/robot_ws/build/lane_and_object_detection
+[1.149s] running symlink_data
+[1.150s] symbolically linking /home/dev/robot_ws/build/lane_and_object_detection/resource/lane_and_object_detection -> /home/dev/robot_ws/install/lane_and_object_detection/share/ament_index/resource_index/packages
+[1.150s] symbolically linking /home/dev/robot_ws/build/lane_and_object_detection/package.xml -> /home/dev/robot_ws/install/lane_and_object_detection/share/lane_and_object_detection
+[1.150s] symbolically linking /home/dev/robot_ws/build/lane_and_object_detection/lane_and_object_detection/best.pt -> /home/dev/robot_ws/install/lane_and_object_detection/share/lane_and_object_detection
+[1.175s] Invoked command in '/home/dev/robot_ws/build/lane_and_object_detection' returned '0': PYTHONPATH=/home/dev/robot_ws/build/lane_and_object_detection/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dev/robot_ws/install/lane_and_object_detection/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dev/robot_ws/build/lane_and_object_detection/build --no-deps symlink_data --force

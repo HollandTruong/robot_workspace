@@ -1,0 +1,18 @@
+running develop
+running egg_info
+writing click_mouse.egg-info/PKG-INFO
+writing dependency_links to click_mouse.egg-info/dependency_links.txt
+writing entry points to click_mouse.egg-info/entry_points.txt
+writing requirements to click_mouse.egg-info/requires.txt
+writing top-level names to click_mouse.egg-info/top_level.txt
+reading manifest file 'click_mouse.egg-info/SOURCES.txt'
+writing manifest file 'click_mouse.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/site.py
+Creating /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/click-mouse.egg-link (link to .)
+Installing click_mouse script to /home/dev/robot_ws/install/click_mouse/lib/click_mouse
+
+Installed /home/dev/robot_ws/build/click_mouse
+running symlink_data
+symbolically linking /home/dev/robot_ws/build/click_mouse/resource/click_mouse -> /home/dev/robot_ws/install/click_mouse/share/ament_index/resource_index/packages
+symbolically linking /home/dev/robot_ws/build/click_mouse/package.xml -> /home/dev/robot_ws/install/click_mouse/share/click_mouse

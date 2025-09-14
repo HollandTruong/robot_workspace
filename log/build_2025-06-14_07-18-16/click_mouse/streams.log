@@ -1,0 +1,37 @@
+[0.896s] Invoking command in '/home/dev/robot_ws/src/click_mouse': PYTHONPATH=/home/dev/robot_ws/build/click_mouse/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/click_mouse build --build-base /home/dev/robot_ws/build/click_mouse/build install --record /home/dev/robot_ws/build/click_mouse/install.log --install-scripts $base/lib/click_mouse --single-version-externally-managed install_data
+[1.106s] running egg_info
+[1.107s] creating ../../build/click_mouse/click_mouse.egg-info
+[1.107s] writing ../../build/click_mouse/click_mouse.egg-info/PKG-INFO
+[1.108s] writing dependency_links to ../../build/click_mouse/click_mouse.egg-info/dependency_links.txt
+[1.108s] writing entry points to ../../build/click_mouse/click_mouse.egg-info/entry_points.txt
+[1.108s] writing requirements to ../../build/click_mouse/click_mouse.egg-info/requires.txt
+[1.109s] writing top-level names to ../../build/click_mouse/click_mouse.egg-info/top_level.txt
+[1.115s] writing manifest file '../../build/click_mouse/click_mouse.egg-info/SOURCES.txt'
+[1.144s] reading manifest file '../../build/click_mouse/click_mouse.egg-info/SOURCES.txt'
+[1.145s] writing manifest file '../../build/click_mouse/click_mouse.egg-info/SOURCES.txt'
+[1.146s] running build
+[1.146s] running build_py
+[1.146s] creating /home/dev/robot_ws/build/click_mouse/build
+[1.147s] creating /home/dev/robot_ws/build/click_mouse/build/lib
+[1.147s] creating /home/dev/robot_ws/build/click_mouse/build/lib/click_mouse
+[1.147s] copying click_mouse/__init__.py -> /home/dev/robot_ws/build/click_mouse/build/lib/click_mouse
+[1.147s] copying click_mouse/click_mouse.py -> /home/dev/robot_ws/build/click_mouse/build/lib/click_mouse
+[1.148s] running install
+[1.149s] running install_lib
+[1.150s] creating /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/click_mouse
+[1.150s] copying /home/dev/robot_ws/build/click_mouse/build/lib/click_mouse/__init__.py -> /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/click_mouse
+[1.151s] copying /home/dev/robot_ws/build/click_mouse/build/lib/click_mouse/click_mouse.py -> /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/click_mouse
+[1.151s] byte-compiling /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/click_mouse/__init__.py to __init__.cpython-38.pyc
+[1.153s] byte-compiling /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/click_mouse/click_mouse.py to click_mouse.cpython-38.pyc
+[1.153s] running install_data
+[1.154s] creating /home/dev/robot_ws/install/click_mouse/share/ament_index
+[1.154s] creating /home/dev/robot_ws/install/click_mouse/share/ament_index/resource_index
+[1.154s] creating /home/dev/robot_ws/install/click_mouse/share/ament_index/resource_index/packages
+[1.154s] copying resource/click_mouse -> /home/dev/robot_ws/install/click_mouse/share/ament_index/resource_index/packages
+[1.154s] copying package.xml -> /home/dev/robot_ws/install/click_mouse/share/click_mouse
+[1.155s] running install_egg_info
+[1.157s] Copying ../../build/click_mouse/click_mouse.egg-info to /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/click_mouse-0.0.0-py3.8.egg-info
+[1.159s] running install_scripts
+[1.177s] Installing click_mouse script to /home/dev/robot_ws/install/click_mouse/lib/click_mouse
+[1.177s] writing list of installed files to '/home/dev/robot_ws/build/click_mouse/install.log'
+[1.199s] Invoked command in '/home/dev/robot_ws/src/click_mouse' returned '0': PYTHONPATH=/home/dev/robot_ws/build/click_mouse/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/click_mouse build --build-base /home/dev/robot_ws/build/click_mouse/build install --record /home/dev/robot_ws/build/click_mouse/install.log --install-scripts $base/lib/click_mouse --single-version-externally-managed install_data

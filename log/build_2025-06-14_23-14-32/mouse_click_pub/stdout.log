@@ -1,0 +1,18 @@
+running develop
+running egg_info
+writing mouse_click_pub.egg-info/PKG-INFO
+writing dependency_links to mouse_click_pub.egg-info/dependency_links.txt
+writing entry points to mouse_click_pub.egg-info/entry_points.txt
+writing requirements to mouse_click_pub.egg-info/requires.txt
+writing top-level names to mouse_click_pub.egg-info/top_level.txt
+reading manifest file 'mouse_click_pub.egg-info/SOURCES.txt'
+writing manifest file 'mouse_click_pub.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/dev/robot_ws/install/mouse_click_pub/lib/python3.8/site-packages/site.py
+Creating /home/dev/robot_ws/install/mouse_click_pub/lib/python3.8/site-packages/mouse-click-pub.egg-link (link to .)
+Installing mouse_click_node script to /home/dev/robot_ws/install/mouse_click_pub/lib/mouse_click_pub
+
+Installed /home/dev/robot_ws/build/mouse_click_pub
+running symlink_data
+symbolically linking /home/dev/robot_ws/build/mouse_click_pub/resource/mouse_click_pub -> /home/dev/robot_ws/install/mouse_click_pub/share/ament_index/resource_index/packages
+symbolically linking /home/dev/robot_ws/build/mouse_click_pub/package.xml -> /home/dev/robot_ws/install/mouse_click_pub/share/mouse_click_pub

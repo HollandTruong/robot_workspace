@@ -1,0 +1,1 @@
+/home/dev/robot_ws/src/csi-camera-ros-wrapper/image_pub/launch/stereo_rect_image_pub.launch.py

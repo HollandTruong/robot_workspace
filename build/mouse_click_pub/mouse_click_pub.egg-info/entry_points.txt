@@ -1,0 +1,3 @@
+[console_scripts]
+mouse_click_node = mouse_click_pub.mouse_click_node:main
+

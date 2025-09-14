@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/click_mouse/click_mouse.egg-info
+writing ../../build/click_mouse/click_mouse.egg-info/PKG-INFO
+writing dependency_links to ../../build/click_mouse/click_mouse.egg-info/dependency_links.txt
+writing entry points to ../../build/click_mouse/click_mouse.egg-info/entry_points.txt
+writing requirements to ../../build/click_mouse/click_mouse.egg-info/requires.txt
+writing top-level names to ../../build/click_mouse/click_mouse.egg-info/top_level.txt
+writing manifest file '../../build/click_mouse/click_mouse.egg-info/SOURCES.txt'
+reading manifest file '../../build/click_mouse/click_mouse.egg-info/SOURCES.txt'
+writing manifest file '../../build/click_mouse/click_mouse.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/dev/robot_ws/build/click_mouse/build
+creating /home/dev/robot_ws/build/click_mouse/build/lib
+creating /home/dev/robot_ws/build/click_mouse/build/lib/click_mouse
+copying click_mouse/__init__.py -> /home/dev/robot_ws/build/click_mouse/build/lib/click_mouse
+copying click_mouse/click_mouse.py -> /home/dev/robot_ws/build/click_mouse/build/lib/click_mouse
+running install
+running install_lib
+creating /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/click_mouse
+copying /home/dev/robot_ws/build/click_mouse/build/lib/click_mouse/__init__.py -> /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/click_mouse
+copying /home/dev/robot_ws/build/click_mouse/build/lib/click_mouse/click_mouse.py -> /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/click_mouse
+byte-compiling /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/click_mouse/__init__.py to __init__.cpython-38.pyc
+byte-compiling /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/click_mouse/click_mouse.py to click_mouse.cpython-38.pyc
+running install_data
+creating /home/dev/robot_ws/install/click_mouse/share/ament_index
+creating /home/dev/robot_ws/install/click_mouse/share/ament_index/resource_index
+creating /home/dev/robot_ws/install/click_mouse/share/ament_index/resource_index/packages
+copying resource/click_mouse -> /home/dev/robot_ws/install/click_mouse/share/ament_index/resource_index/packages
+copying package.xml -> /home/dev/robot_ws/install/click_mouse/share/click_mouse
+running install_egg_info
+Copying ../../build/click_mouse/click_mouse.egg-info to /home/dev/robot_ws/install/click_mouse/lib/python3.8/site-packages/click_mouse-0.0.0-py3.8.egg-info
+running install_scripts
+Installing click_mouse script to /home/dev/robot_ws/install/click_mouse/lib/click_mouse
+writing list of installed files to '/home/dev/robot_ws/build/click_mouse/install.log'

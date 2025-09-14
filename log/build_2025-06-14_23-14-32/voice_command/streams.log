@@ -1,0 +1,25 @@
+[0.661s] Invoking command in '/home/dev/robot_ws/build/voice_command': PYTHONPATH=/home/dev/robot_ws/build/voice_command/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dev/robot_ws/install/voice_command/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dev/robot_ws/build/voice_command/build --no-deps symlink_data
+[0.867s] running develop
+[0.977s] running egg_info
+[0.978s] creating voice_command.egg-info
+[0.978s] writing voice_command.egg-info/PKG-INFO
+[0.978s] writing dependency_links to voice_command.egg-info/dependency_links.txt
+[0.978s] writing entry points to voice_command.egg-info/entry_points.txt
+[0.978s] writing requirements to voice_command.egg-info/requires.txt
+[0.978s] writing top-level names to voice_command.egg-info/top_level.txt
+[0.979s] writing manifest file 'voice_command.egg-info/SOURCES.txt'
+[1.003s] reading manifest file 'voice_command.egg-info/SOURCES.txt'
+[1.004s] writing manifest file 'voice_command.egg-info/SOURCES.txt'
+[1.039s] running build_ext
+[1.039s] Creating /home/dev/robot_ws/install/voice_command/lib/python3.8/site-packages/site.py
+[1.041s] Creating /home/dev/robot_ws/install/voice_command/lib/python3.8/site-packages/voice-command.egg-link (link to .)
+[1.041s] Installing voice_publisher_node script to /home/dev/robot_ws/install/voice_command/lib/voice_command
+[1.041s] 
+[1.041s] Installed /home/dev/robot_ws/build/voice_command
+[1.042s] running symlink_data
+[1.042s] creating /home/dev/robot_ws/install/voice_command/share/ament_index
+[1.042s] creating /home/dev/robot_ws/install/voice_command/share/ament_index/resource_index
+[1.042s] creating /home/dev/robot_ws/install/voice_command/share/ament_index/resource_index/packages
+[1.042s] symbolically linking /home/dev/robot_ws/build/voice_command/resource/voice_command -> /home/dev/robot_ws/install/voice_command/share/ament_index/resource_index/packages
+[1.042s] symbolically linking /home/dev/robot_ws/build/voice_command/package.xml -> /home/dev/robot_ws/install/voice_command/share/voice_command
+[1.067s] Invoked command in '/home/dev/robot_ws/build/voice_command' returned '0': PYTHONPATH=/home/dev/robot_ws/build/voice_command/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dev/robot_ws/install/voice_command/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dev/robot_ws/build/voice_command/build --no-deps symlink_data

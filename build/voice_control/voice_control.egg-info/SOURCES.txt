@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+resource/voice_control
+voice_control/__init__.py
+voice_control/voice_control.py
+voice_control.egg-info/PKG-INFO
+voice_control.egg-info/SOURCES.txt
+voice_control.egg-info/dependency_links.txt
+voice_control.egg-info/entry_points.txt
+voice_control.egg-info/requires.txt
+voice_control.egg-info/top_level.txt
+voice_control.egg-info/zip-safe
